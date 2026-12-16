@@ -15,11 +15,12 @@ namespace Git_Glushkov1
         public Form1()
         {
             InitializeComponent();
+            Console.WriteLine("Изменение 1")
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            this.Text = "Ветка 1";
         }
     }
 }
