@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37327.17
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Git_Glushkov1", "Git_Glushkov1\Git_Glushkov1.csproj", "{A08530A0-BC29-4DF1-9230-59C52318E191}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A08530A0-BC29-4DF1-9230-59C52318E191}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A08530A0-BC29-4DF1-9230-59C52318E191}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A08530A0-BC29-4DF1-9230-59C52318E191}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A08530A0-BC29-4DF1-9230-59C52318E191}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC9E580F-753D-425D-BC8F-1FD62CB0D9DF}
+	EndGlobalSection
+EndGlobal
