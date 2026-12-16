@@ -19,7 +19,7 @@ namespace Git_Glushkov1
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            this.Text = "Главная ветка";
         }
     }
 }
