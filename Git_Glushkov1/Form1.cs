@@ -16,5 +16,10 @@ namespace Git_Glushkov1
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
